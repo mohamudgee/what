@@ -1,0 +1,127 @@
+body{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: azure;
+    background-image: url(back.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.Logo{
+    font-size: larger;
+    font-family: fantasy;
+}
+a{
+    font-size: xx-large;
+    font-family: 'Times New Roman', Times, serif;
+    text-decoration: none;
+    padding-right: 20px;
+    color: black;
+    border: solid;
+    padding-left: 20px;
+    border-radius: 12px;
+    background-color: azure;
+    font-weight: bolder;
+    height: 100px;
+}
+a:hover{
+    background-color: red;
+}
+h1{
+    color: black;
+}
+p{
+    font-size: larger;
+    font-weight: bold;
+}
+button{
+    width: 200px;
+    height: 80px;
+    background-color: black;
+    color: white;
+    border-radius: 12px;
+    cursor: pointer;
+}
+button:hover{
+    color: blue;
+    background-color: red;
+}
+header,footer{
+    background-color: black;
+    color: white;
+    height: 100px;
+    padding-top: 20px;
+    border-radius: 12px;
+}
+.gallery img{
+ padding-top: 20px;
+ padding-left: 20px;
+ padding-right: 20px;
+ padding-bottom: 20px;
+ animation: bounce 2s infinite;
+}
+@keyframes bounce{
+    0%, 100%{transform: translateY(0);}
+    50%{transform: translateX(-10px);}
+}
+img{
+    border-radius: 12%;
+    width: 300px;
+    height: 300px;
+}
+span{
+    color:crimson;
+}
+footer{
+    padding-top: 60px;
+    font-size: xx-large;
+}
+.ali img{
+    padding-top: 20px;
+    border-radius: 12px;
+    animation: bounce 2s infinite;
+}
+@keyframes bounce{
+    0%, 100%{transform: translateY(0);}
+    50%{transform: translateX(-10px);}
+}
+.info{
+    color: blue;
+    font-size: xx-large;
+    font-family: 'Times New Roman', Times, serif;
+    border: snow;
+}
+.that{
+    font-size: x-large;
+    color: pink;
+}
+form input,form textarea{
+    width: 550px;
+    height: 60px;
+    border-radius: 5px;
+    border-color: blue;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+#Mohamud{
+    background-color: blue;
+    color: white;
+    font-size: xx-large;
+    font-weight: bold;
+    cursor: pointer;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    animation: bounce 2s infinite;
+}
+@keyframes bounce{
+    0%, 100%{transform: translateY(0);}
+    50%{transform: translateY(-20px);}
+}
+#Mohamud:hover{
+    background-color: red;
+}
+h2{
+    color: blue;
+    font-size: xx-large;
+    font-weight: bolder;
+}
+
